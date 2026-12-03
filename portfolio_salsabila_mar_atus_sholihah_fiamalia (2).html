@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salsabila M. S. Fiamalia | Electrical Engineer & HSE Specialist</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Custom Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#f0f4f9',
+              100: '#dce5f2',
+              200: '#bccce4',
+              600: '#1e3a8a',
+              700: '#172e6e',
+              800: '#102254',
+              900: '#0a1638',
+            },
+            gold: {
+              50: '#fcf9ee',
+              100: '#f6efd3',
+              200: '#eddca3',
+              400: '#d4af37',
+              500: '#c59b27',
+              600: '#a67c18',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle grid background pattern for Hero */
+    .bg-grid-pattern {
+      background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    /* Smooth image zoom on card hover */
+    .img-zoom {
+      transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .group:hover .img-zoom {
+      transform: scale(1.04);
+    }
+    /* Smooth fade for embedded Drive folder previews */
+    .drive-frame {
+      border: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #f8fafc;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold-200 selection:text-navy-900">
+
+  <!-- =========================================================
+       NAVIGATION BAR
+  ========================================================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Brand / Initials -->
+        <a href="#home" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-lg bg-navy-800 text-gold-400 flex items-center justify-center font-heading font-extrabold text-lg shadow-sm group-hover:bg-navy-900 transition">
+            SF
+          </div>
+          <span class="font-heading font-bold text-navy-900 tracking-tight text-base sm:text-lg">
+            Salsabila <span class="text-gold-600">Fiamalia</span>
+          </span>
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-navy-800 transition">About Me</a>
+          <a href="#experience" class="hover:text-navy-800 transition">Experience & Projects</a>
+          <a href="#skills" class="hover:text-navy-800 transition">My Skills</a>
+          <a href="#certifications" class="hover:text-navy-800 transition">Certifications</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-navy-800 text-white hover:bg-navy-900 transition shadow-sm">
+            Contact Me
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+      <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-800">About Me</a>
+      <a href="#experience" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-800">Experience & Projects</a>
+      <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-800">My Skills</a>
+      <a href="#certifications" class="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:bg-navy-50 hover:text-navy-800">Certifications</a>
+      <a href="#contact" class="block px-3 py-2 rounded-md text-base font-semibold text-navy-800 bg-gold-100/70">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================== -->
+  <section id="home" class="relative bg-white bg-grid-pattern border-b border-slate-200/80 overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-50 border border-navy-100 text-navy-800 text-xs sm:text-sm font-semibold">
+            <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
+            Certified Ahli K3 Umum (AK3U) &bull; Electrical Engineer
+          </div>
+
+          <h1 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 leading-tight">
+            Hi, I’m <span class="text-navy-700">Salsabila Mar’atus Sholihah Fiamalia</span>
+          </h1>
+
+          <!-- Tagline -->
+          <p class="text-lg sm:text-xl font-medium text-gold-600 border-l-4 border-gold-500 pl-4 py-0.5">
+            “Bridging Electrical Engineering Precision with Workplace Health & Safety Excellence.”
+          </p>
+
+          <p class="text-slate-600 text-base leading-relaxed max-w-2xl">
+            Electrical Engineering graduate from Universitas Muhammadiyah Surakarta holding an Official Ministry of Manpower (Kemnaker RI) General OHS Expert certification. Dedicated to creating safer, compliant, and data-driven industrial environments.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-navy-800 text-white font-semibold text-sm hover:bg-navy-900 shadow-md shadow-navy-800/15 transition">
+              <i data-lucide="send" class="w-4 h-4 text-gold-400"></i>
+              Get In Touch
+            </a>
+            <a href="#experience" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white border border-slate-300 text-navy-900 font-semibold text-sm hover:border-navy-800 hover:bg-navy-50/40 transition">
+              <i data-lucide="briefcase" class="w-4 h-4 text-navy-700"></i>
+              Explore Experience
+            </a>
+            <button type="button" onclick="openDriveModal('1RdZkR67bwAd10SReCZ3fDg9VlFjEh2AC', 'Foto Profil & Dokumentasi Diri')" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-gold-50 border border-gold-400 text-navy-900 font-semibold text-sm hover:bg-gold-100 transition">
+              <i data-lucide="folder-open" class="w-4 h-4 text-gold-600"></i>
+              Foto Diri
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Visual Card (Profile Photo & Key Highlights) -->
+        <div class="lg:col-span-5">
+          <div class="relative bg-white rounded-2xl border border-slate-200 p-7 shadow-xl shadow-slate-200/60">
+            <!-- Decorative Gold Top Bar -->
+            <div class="absolute top-0 left-6 right-6 h-1.5 bg-gradient-to-r from-navy-800 via-gold-500 to-navy-800 rounded-b-md"></div>
+
+            <div class="flex items-center gap-4 pb-6 border-b border-slate-100">
+              <!-- Profile Photo Slot linked directly to Foto Diri Folder -->
+              <div onclick="openDriveModal('1RdZkR67bwAd10SReCZ3fDg9VlFjEh2AC', 'Foto Profil — Salsabila Mar’atus Sholihah Fiamalia')" title="Klik untuk memperbesar Foto Profil" class="group/photo relative w-24 h-28 rounded-2xl overflow-hidden border-2 border-gold-400 shadow-md shrink-0 bg-slate-100 cursor-pointer">
+                <iframe
+                  src="https://drive.google.com/embeddedfolderview?id=1RdZkR67bwAd10SReCZ3fDg9VlFjEh2AC#grid"
+                  title="Foto Profil Salsabila"
+                  class="w-full h-full border-0 pointer-events-none scale-125 origin-top"
+                  loading="lazy">
+                </iframe>
+                <div class="absolute inset-0 bg-navy-900/75 opacity-0 group-hover/photo:opacity-100 transition flex flex-col items-center justify-center text-white text-[10px] font-semibold p-1 text-center">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold-400 mb-0.5"></i>
+                  Perbesar Foto
+                </div>
+              </div>
+              <div>
+                <h2 class="font-heading font-bold text-navy-900 text-lg leading-snug">Salsabila M. S. Fiamalia</h2>
+                <p class="text-xs font-medium text-slate-500 mt-0.5">Bandung, West Java, Indonesia</p>
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-gold-100 text-gold-600 text-xs font-semibold">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> AK3U Kemnaker RI
+                  </span>
+                  <button type="button" onclick="openDriveModal('1RdZkR67bwAd10SReCZ3fDg9VlFjEh2AC', 'Foto Profil — Salsabila Mar’atus Sholihah Fiamalia')" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-navy-800 text-white hover:bg-navy-900 text-[11px] font-semibold transition">
+                    <i data-lucide="image" class="w-3 h-3 text-gold-400"></i> Lihat Foto Diri
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Credentials Summary -->
+            <div class="grid grid-cols-2 gap-4 py-6 border-b border-slate-100">
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-xs text-slate-500 font-medium">Education</p>
+                <p class="font-heading font-bold text-navy-900 text-sm mt-1">B.Eng. Electrical</p>
+                <p class="text-xs text-gold-600 font-semibold mt-0.5">GPA 3.38 / 4.00</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-xs text-slate-500 font-medium">English Proficiency</p>
+                <p class="font-heading font-bold text-navy-900 text-sm mt-1">TOEFL ITP</p>
+                <p class="text-xs text-gold-600 font-semibold mt-0.5">Score: 570</p>
+              </div>
+            </div>
+
+            <!-- Core Focus Areas -->
+            <div class="pt-5 space-y-2.5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Core Specializations</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-800 text-xs font-medium">HIRADC & JSA</span>
+                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-800 text-xs font-medium">SMK3 Compliance</span>
+                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-800 text-xs font-medium">Electrical & IoT</span>
+                <span class="px-3 py-1 rounded-lg bg-navy-50 text-navy-800 text-xs font-medium">Operational Audit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CERTIFICATIONS & TRAINING SECTION
+  ========================================================== -->
+  <section id="certifications" class="py-20 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Verified Credentials</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+            Certifications & Specialized Training
+          </h2>
+        </div>
+        <p class="text-xs text-slate-500 max-w-md">
+          Pratinjau langsung dari Google Drive. Klik tombol <strong>Perbesar Dokumen</strong> atau <strong>Buka di Drive</strong> jika pratinjau belum termuat.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mt-12">
+        <!-- Cert 1: AK3U Kemnaker RI -->
+        <div class="relative bg-gradient-to-br from-navy-900 to-navy-800 text-white rounded-2xl p-6 shadow-lg flex flex-col justify-between overflow-hidden">
+          <div class="absolute -right-6 -top-6 w-24 h-24 rounded-full bg-gold-500/15"></div>
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-gold-500/20 border border-gold-400/40 text-gold-400 flex items-center justify-center mb-4">
+              <i data-lucide="shield-alert" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gold-400">Issued: November 2026</span>
+            <h3 class="font-heading text-lg font-bold mt-1">
+              Ahli Keselamatan dan Kesehatan Kerja Umum (AK3U)
+            </h3>
+            <p class="text-sm text-navy-100 mt-2">
+              Ministry of Manpower of the Republic of Indonesia (Kemnaker RI)
+            </p>
+            <!-- Embedded Drive Preview -->
+            <div class="mt-4 w-full h-44 rounded-xl overflow-hidden border border-navy-700 bg-navy-950">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD#grid"
+                title="Sertifikat AK3U Kemnaker RI"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-navy-700 flex flex-wrap items-center justify-between gap-2">
+            <button type="button" onclick="openDriveModal('11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD', 'Sertifikat & Surat Keterangan AK3U — Kemnaker RI')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 text-xs font-bold transition">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar Dokumen
+            </button>
+            <a href="https://drive.google.com/drive/folders/11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-gold-400 hover:text-gold-300 underline">
+              Buka di Drive <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cert 2: HSE (3 Certificates) -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center mb-4">
+              <i data-lucide="flame" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gold-600">Issued: November 2026</span>
+            <h3 class="font-heading text-lg font-bold text-navy-900 mt-1">
+              HSE Specialized Certifications (3 Certificates)
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">
+              Issued by <strong>PT. Mutiara Mutu Sertifikasi</strong>
+            </p>
+            <ul class="mt-2.5 space-y-1 text-xs text-slate-600">
+              <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-gold-500"></span> Basic First Aid & Basic Fire Fighter</li>
+              <li class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-gold-500"></span> AK3U Candidate Training (Kemnaker RI Certified)</li>
+            </ul>
+            <!-- Embedded Drive Preview -->
+            <div class="mt-3.5 w-full h-44 rounded-xl overflow-hidden border border-slate-200 bg-white">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD#grid"
+                title="Sertifikat HSE PT Mutiara Mutu Sertifikasi"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+            <button type="button" onclick="openDriveModal('11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD', 'Sertifikat HSE (Basic First Aid, Fire Fighting & AK3U)')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold-400"></i> Perbesar Dokumen
+            </button>
+            <a href="https://drive.google.com/drive/folders/11lM3YsQ-PWa5t27tZa3M54bxArGw9hmD?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-navy-800 hover:text-gold-600 underline">
+              Buka di Drive <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cert 3: TOEFL ITP -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-navy-100 text-navy-800 flex items-center justify-center mb-4">
+              <i data-lucide="award" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-gold-600">Valid: Oct 2025 – Oct 2027</span>
+            <h3 class="font-heading text-lg font-bold text-navy-900 mt-1">
+              TOEFL ITP Certification
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">
+              Issued in Yogyakarta &bull; <strong>Total Score: 570</strong>
+            </p>
+            <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+              Demonstrates strong upper-intermediate English proficiency for technical manuals, international standards, and executive reporting.
+            </p>
+            <!-- Embedded Drive Preview -->
+            <div class="mt-3.5 w-full h-44 rounded-xl overflow-hidden border border-slate-200 bg-white">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1zVZyXBRT6vwKZa0HrY_Gmvfi-nHEfX1I#grid"
+                title="Sertifikat TOEFL ITP 570"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+            <button type="button" onclick="openDriveModal('1zVZyXBRT6vwKZa0HrY_Gmvfi-nHEfX1I', 'Sertifikat TOEFL ITP (Skor: 570)')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition">
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold-400"></i> Perbesar Dokumen
+            </button>
+            <a href="https://drive.google.com/drive/folders/1zVZyXBRT6vwKZa0HrY_Gmvfi-nHEfX1I?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-navy-800 hover:text-gold-600 underline">
+              Buka di Drive <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT SECTION & FOOTER
+  ========================================================== -->
+  <section id="about" class="py-20 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">About Me</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+          Analytical Engineering Mind with Strong OHS Commitment
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-10 items-start">
+        <!-- Narrative Bio & Graduation Photo Preview -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-7 shadow-sm space-y-4 text-slate-600 leading-relaxed">
+            <p>
+              I am an <strong class="text-navy-900">Electrical Engineering graduate</strong> from Universitas Muhammadiyah Surakarta with an official <strong class="text-navy-900">General Occupational Health and Safety Expert (Ahli K3 Umum / AK3U)</strong> certification issued by the Ministry of Manpower of the Republic of Indonesia (Kemnaker RI).
+            </p>
+            <p>
+              My background combines technical electrical troubleshooting, IoT-based monitoring systems, and thorough field auditing with practical OHS frameworks including <strong class="text-navy-900">Job Safety Analysis (JSA)</strong>, <strong class="text-navy-900">HIRADC</strong>, and <strong class="text-navy-900">SMK3</strong>. Whether inspecting fire protection systems on the factory floor or auditing operational inventory across 50 retail outlets, I bring high precision, structured documentation, and clear communication.
+            </p>
+          </div>
+
+          <!-- Graduation & Academic Milestone Live Drive Preview Card -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-600">Academic Milestone</span>
+                <h4 class="font-heading font-bold text-navy-900 text-base">Graduation Portrait — Universitas Muhammadiyah Surakarta</h4>
+              </div>
+              <button type="button" onclick="openDriveModal('18OnUMXxC-ml1o9d5NDz6vlVc0GcCpFpw', 'Foto Wisuda — Universitas Muhammadiyah Surakarta')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-gold-400"></i> Perbesar Galeri
+              </button>
+            </div>
+            <!-- Embedded Live Google Drive Grid -->
+            <div class="w-full h-64 rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=18OnUMXxC-ml1o9d5NDz6vlVc0GcCpFpw#grid"
+                title="Foto Wisuda UMS"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Leadership Highlights -->
+        <div class="lg:col-span-5 space-y-5">
+          <!-- Education Card -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-xs font-semibold text-gold-600">Sept 2020 – April 2025</span>
+                <h3 class="font-heading font-bold text-navy-900 text-base mt-0.5">Universitas Muhammadiyah Surakarta</h3>
+                <p class="text-sm font-medium text-slate-700">Bachelor of Engineering in Electrical Engineering</p>
+                <p class="text-xs text-slate-500 mt-1">Surakarta, Central Java &bull; <strong class="text-navy-800">GPA: 3.38 / 4.00</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Organizational Experience Card -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-gold-100 text-gold-600 flex items-center justify-center">
+                  <i data-lucide="users" class="w-4 h-4"></i>
+                </div>
+                <h3 class="font-heading font-bold text-navy-900 text-sm uppercase tracking-wide">Leadership & Organizations</h3>
+              </div>
+              <button type="button" onclick="openDriveModal('1avY2-dSZPF41w9pAqXES7MphgMWZowaI', 'Dokumentasi Robot Research & Kompetisi KRI-KRSTI')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-gold-50 hover:bg-gold-100 border border-gold-300 text-navy-900 text-[11px] font-bold transition">
+                <i data-lucide="image" class="w-3 h-3 text-gold-600"></i> Foto Robotik
+              </button>
+            </div>
+
+            <div class="border-l-2 border-navy-200 pl-3.5 space-y-3">
+              <div>
+                <h4 class="font-semibold text-navy-900 text-sm">Adisha UMS &mdash; Administration Member</h4>
+                <p class="text-xs text-slate-400">Jan 2022 – Dec 2022</p>
+                <p class="text-xs text-slate-600 mt-1">Managed documentation, training schedules, logistics, and committee coordination for the KRI–KRSTI robotics competition.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold text-navy-900 text-sm">Robot Research UMS &mdash; General Treasurer</h4>
+                <p class="text-xs text-slate-400">Jan 2021 – Dec 2022</p>
+                <p class="text-xs text-slate-600 mt-1">Managed organizational budgeting, transparent financial reporting, and procurement of robotics components and materials.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EXPERIENCE & PROJECTS SECTION (GRID CARD)
+  ========================================================== -->
+  <section id="experience" class="py-20 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Career & Engineering Portfolio</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+            Work Experience & Featured Projects
+          </h2>
+        </div>
+        <p class="text-sm text-slate-500 max-w-md">
+          Hands-on field experience in industrial HSE inspection, multi-outlet operational auditing, tactical vehicle electrical systems, and IoT monitoring.
+        </p>
+      </div>
+
+      <!-- 2x2 Responsive Card Grid with Live Google Drive Previews -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mt-12">
+
+        <!-- Card 1: PT. Sansan Saudaratex Jaya -->
+        <article class="group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-gold-400 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <!-- Live Drive Folder Preview Banner -->
+            <div class="relative h-60 w-full overflow-hidden bg-navy-900 border-b border-slate-200">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=12iyNqUf_1ZMVXB5S7btBGdEf9OeV5pjp#grid"
+                title="Dokumentasi PT. Sansan Saudaratex Jaya"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+              <div class="absolute top-3 right-3 flex items-center gap-2">
+                <button type="button" onclick="openDriveModal('12iyNqUf_1ZMVXB5S7btBGdEf9OeV5pjp', 'Dokumentasi Magang HSE — PT. Sansan Saudaratex Jaya')" class="px-3 py-1 rounded-full bg-navy-900/90 hover:bg-navy-800 text-gold-400 text-xs font-semibold shadow backdrop-blur-sm flex items-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Perbesar
+                </button>
+                <span class="px-2.5 py-1 rounded-full bg-white/95 text-navy-900 text-xs font-semibold shadow">
+                  Nov 2026
+                </span>
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full bg-navy-800 text-gold-400 text-xs font-semibold">
+                  HSE Internship
+                </span>
+                <span class="text-xs text-slate-500 font-medium">Cimahi, West Java</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-navy-700 transition">
+                HSE Intern &mdash; PT. Sansan Saudaratex Jaya
+              </h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Conducted workplace safety observations to identify potential OHS hazards and risks, documenting both positive and non-compliant findings.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Inspected fire protection systems and electrical installations, evaluating compliance against Indonesian OHS regulations.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Formulated actionable corrective recommendations based on field inspections to elevate workplace safety standards.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-6 pt-3 border-t border-slate-200/70 flex flex-wrap gap-2">
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Safety Inspection</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Fire Protection</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Electrical Safety</span>
+          </div>
+        </article>
+
+        <!-- Card 2: PT. Citarasa Kuliner Indonesia -->
+        <article class="group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-gold-400 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <!-- Live Drive Folder Preview Banner -->
+            <div class="relative h-60 w-full overflow-hidden bg-navy-900 border-b border-slate-200">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1yHqHwHcI1EzOK0AKoj7XPZRzOcd5TOqu#grid"
+                title="Dokumentasi Audit PT. Citarasa Kuliner Indonesia"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+              <div class="absolute top-3 right-3 flex items-center gap-2">
+                <button type="button" onclick="openDriveModal('1yHqHwHcI1EzOK0AKoj7XPZRzOcd5TOqu', 'Dokumentasi Audit 50 Outlet — PT. Citarasa Kuliner Indonesia')" class="px-3 py-1 rounded-full bg-navy-900/90 hover:bg-navy-800 text-gold-400 text-xs font-semibold shadow backdrop-blur-sm flex items-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Perbesar
+                </button>
+                <span class="px-2.5 py-1 rounded-full bg-white/95 text-navy-900 text-xs font-semibold shadow">
+                  Jan – Mar 2026
+                </span>
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-semibold">
+                  Freelance Audit
+                </span>
+                <span class="text-xs text-slate-500 font-medium">Bandung, West Java</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-navy-700 transition">
+                Data Collection & Audit Staff &mdash; PT. Citarasa Kuliner Indonesia
+              </h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Audited and validated operational data across <strong class="text-navy-900">50 outlets</strong>—covering physical inventory, sales records, and store SOP compliance.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Analyzed variances between physical stock and sales reports to identify bottlenecks and deliver data-driven efficiency recommendations.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Collected outlet staff feedback and compiled structured management audit reports during field visits.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-6 pt-3 border-t border-slate-200/70 flex flex-wrap gap-2">
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">50-Outlet Audit</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Data Validation</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Reporting</span>
+          </div>
+        </article>
+
+        <!-- Card 3: PT. Pindad -->
+        <article class="group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-gold-400 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <!-- Live Drive Folder Preview Banner -->
+            <div class="relative h-60 w-full overflow-hidden bg-navy-900 border-b border-slate-200">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1XYZcDcNj6_0rTIiCSIfxpynDDrCcRikW#grid"
+                title="Dokumentasi Magang PT. Pindad"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+              <div class="absolute top-3 right-3 flex items-center gap-2">
+                <button type="button" onclick="openDriveModal('1XYZcDcNj6_0rTIiCSIfxpynDDrCcRikW', 'Dokumentasi Magang Divisi Kendaraan Khusus — PT. Pindad')" class="px-3 py-1 rounded-full bg-navy-900/90 hover:bg-navy-800 text-gold-400 text-xs font-semibold shadow backdrop-blur-sm flex items-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Perbesar
+                </button>
+                <span class="px-2.5 py-1 rounded-full bg-white/95 text-navy-900 text-xs font-semibold shadow">
+                  Mar – Apr 2023
+                </span>
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-semibold">
+                  Engineering Internship
+                </span>
+                <span class="text-xs text-slate-500 font-medium">Bandung, West Java</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-navy-700 transition">
+                Special Vehicles Division Intern &mdash; PT. Pindad
+              </h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Assisted in analyzing vehicle electrical systems and studied <strong class="text-navy-900">CAN Bus</strong> communication architecture on the Anoa 6x6 tactical vehicle.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Supported technical documentation and engineering archiving for special-purpose defense vehicle development.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Participated in technical design discussions, project evaluations, and component prototype testing.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-6 pt-3 border-t border-slate-200/70 flex flex-wrap gap-2">
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">CAN Bus Systems</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Vehicle Electrical</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Prototype Testing</span>
+          </div>
+        </article>
+
+        <!-- Card 4: Featured IoT Engineering Thesis Project -->
+        <article class="group bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200 hover:border-gold-400 overflow-hidden shadow-sm hover:shadow-xl hover:shadow-navy-900/5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <!-- Live Drive Folder Preview Banner -->
+            <div class="relative h-60 w-full overflow-hidden bg-navy-900 border-b border-slate-200">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1JPKQh5dihWOBCbIOFxYy5Ubi-iMSf4Dz#grid"
+                title="Dokumentasi Tugas Akhir IoT"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+              <div class="absolute top-3 right-3 flex items-center gap-2">
+                <button type="button" onclick="openDriveModal('1JPKQh5dihWOBCbIOFxYy5Ubi-iMSf4Dz', 'Dokumentasi Tugas Akhir — IoT Indoor Air Quality Monitoring')" class="px-3 py-1 rounded-full bg-navy-900/90 hover:bg-navy-800 text-gold-400 text-xs font-semibold shadow backdrop-blur-sm flex items-center gap-1 transition">
+                  <i data-lucide="maximize-2" class="w-3 h-3"></i> Perbesar
+                </button>
+                <span class="px-2.5 py-1 rounded-full bg-white/95 text-navy-900 text-xs font-semibold shadow">
+                  Thesis
+                </span>
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-3 py-1 rounded-full bg-gold-100 text-gold-600 text-xs font-semibold">
+                  Featured IoT Project
+                </span>
+                <span class="text-xs text-slate-500 font-medium">2024 – 2025</span>
+              </div>
+              <h3 class="font-heading text-xl font-bold text-navy-900 group-hover:text-navy-700 transition">
+                IoT-Based Indoor Air Quality Monitoring System with Real-Time Telegram Alerts
+              </h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Designed and built an embedded environmental monitoring device to track indoor air quality parameters in real time.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Integrated automated early-warning notifications via <strong class="text-navy-900">Telegram Bot API</strong> whenever hazardous air thresholds are detected.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 shrink-0 mt-0.5"></i>
+                  <span>Directly applicable to industrial OHS environmental health monitoring and workplace hazard prevention.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-6 pt-3 border-t border-slate-200/70 flex flex-wrap gap-2">
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Arduino IDE / IoT</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Telegram API</span>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-white border border-slate-200 text-slate-600">Early Warning System</span>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Field & Training Documentation Strip (Live Drive Previews) -->
+      <div class="mt-14 pt-10 border-t border-slate-200/80">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Visual Documentation</span>
+            <h3 class="font-heading text-lg font-bold text-navy-900">Field Training, Robotics & Academic Activities</h3>
+          </div>
+          <span class="text-xs text-slate-400">Live Google Drive Folders &bull; Click button to expand</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Gallery Folder 1: Training AK3U -->
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm flex flex-col">
+            <div class="h-52 w-full bg-slate-100">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=10-IOHN8xxMIFaVsVrv22n1mudadF3sZI#grid"
+                title="Training Calon AK3U"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-2 border-t border-slate-100">
+              <div>
+                <p class="font-heading font-bold text-navy-900 text-sm">Training Calon AK3U</p>
+                <p class="text-xs text-slate-500">Pembinaan & Praktik Lapangan K3</p>
+              </div>
+              <button type="button" onclick="openDriveModal('10-IOHN8xxMIFaVsVrv22n1mudadF3sZI', 'Dokumentasi Training Calon AK3U — Kemnaker RI')" class="px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition shrink-0">
+                Buka Semua
+              </button>
+            </div>
+          </div>
+
+          <!-- Gallery Folder 2: Robotik UMS -->
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm flex flex-col">
+            <div class="h-52 w-full bg-slate-100">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=1avY2-dSZPF41w9pAqXES7MphgMWZowaI#grid"
+                title="Dokumentasi Robotik UMS"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-2 border-t border-slate-100">
+              <div>
+                <p class="font-heading font-bold text-navy-900 text-sm">Robot Research & KRI–KRSTI</p>
+                <p class="text-xs text-slate-500">Adisha UMS & Tim Robotika</p>
+              </div>
+              <button type="button" onclick="openDriveModal('1avY2-dSZPF41w9pAqXES7MphgMWZowaI', 'Dokumentasi Robot Research & Kompetisi KRI–KRSTI')" class="px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition shrink-0">
+                Buka Semua
+              </button>
+            </div>
+          </div>
+
+          <!-- Gallery Folder 3: Sertifikat Kuliah & Seminar -->
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm flex flex-col">
+            <div class="h-52 w-full bg-slate-100">
+              <iframe
+                src="https://drive.google.com/embeddedfolderview?id=114eA0WHSlUfISMxgYiwg-4NBJu_ejWbD#grid"
+                title="Sertifikat Saat Kuliah"
+                class="drive-frame"
+                loading="lazy">
+              </iframe>
+            </div>
+            <div class="p-4 flex items-center justify-between gap-2 border-t border-slate-100">
+              <div>
+                <p class="font-heading font-bold text-navy-900 text-sm">Academic & Technical Certificates</p>
+                <p class="text-xs text-slate-500">Seminar Nasional, IoT & KKL UMS</p>
+              </div>
+              <button type="button" onclick="openDriveModal('114eA0WHSlUfISMxgYiwg-4NBJu_ejWbD', 'Sertifikat Akademik, Seminar & Kuliah Kerja Lapangan')" class="px-3 py-1.5 rounded-lg bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold transition shrink-0">
+                Buka Semua
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MY SKILLS & COMPETENCIES SECTION
+  ========================================================== -->
+  <section id="skills" class="py-20 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Capabilities & Tools</span>
+        <h2 class="font-heading text-2xl sm:text-3xl font-bold text-navy-900 mt-1">
+          My Skills & Core Competencies
+        </h2>
+        <p class="text-sm text-slate-600 mt-2">
+          A multidisciplinary blend of Occupational Health & Safety governance, electrical engineering tools, and structured data administration.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+        <!-- Skill Group 1: HSE Competencies -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center">
+              <i data-lucide="hard-hat" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-navy-900 text-base">HSE & Safety Standards</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">Ahli K3 Umum (AK3U)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">Job Safety Analysis (JSA)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">HIRADC</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">SMK3 Compliance</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">Basic First Aid (P3K)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-50 text-navy-900 border border-navy-100 text-xs font-semibold">Basic Fire Fighting</span>
+          </div>
+        </div>
+
+        <!-- Skill Group 2: Engineering & Software -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-gold-100 text-gold-600 flex items-center justify-center">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-navy-900 text-base">Technical & Engineering</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold">PLC (Programmable Logic Controller)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold">Arduino IDE & IoT</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold">MATLAB</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold">Electrical Inspection</span>
+            <span class="px-3 py-1.5 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 text-xs font-semibold">CAN Bus Diagnostics</span>
+          </div>
+        </div>
+
+        <!-- Skill Group 3: Productivity, Audit & Languages -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-navy-50 text-navy-800 flex items-center justify-center">
+              <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-heading font-bold text-navy-900 text-base">Productivity & Languages</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-gold-50 text-navy-900 border border-gold-200 text-xs font-semibold">Microsoft Office (Word, Excel, PPT)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-gold-50 text-navy-900 border border-gold-200 text-xs font-semibold">Google Workspace</span>
+            <span class="px-3 py-1.5 rounded-xl bg-gold-50 text-navy-900 border border-gold-200 text-xs font-semibold">Data Audit & Reporting</span>
+            <span class="px-3 py-1.5 rounded-xl bg-gold-50 text-navy-900 border border-gold-200 text-xs font-semibold">Canva & CapCut</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-800 text-gold-400 text-xs font-semibold">Indonesian (Native)</span>
+            <span class="px-3 py-1.5 rounded-xl bg-navy-800 text-gold-400 text-xs font-semibold">English (TOEFL ITP 570)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       THANK YOU CLOSING SLIDE & CONTACT SECTION
+  ========================================================== -->
+  <section id="contact" class="relative py-20 sm:py-24 bg-gradient-to-br from-navy-900 via-navy-800 to-navy-900 text-white overflow-hidden">
+    <!-- Subtle Decorative Gold Accents -->
+    <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-gold-500/10 blur-2xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-gold-400/10 blur-2xl pointer-events-none"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Thank You Banner Slide -->
+      <div class="text-center max-w-3xl mx-auto space-y-5 pb-14 border-b border-navy-700/80">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-400/40 text-gold-400 text-xs font-bold uppercase tracking-widest">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Thank You for Visiting
+        </div>
+
+        <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+          Terima Kasih &amp; <span class="text-gold-400">Let’s Connect!</span>
+        </h2>
+
+        <p class="text-navy-100 text-base sm:text-lg leading-relaxed">
+          Thank you for taking the time to review my qualifications, certifications, and project experience. I am open to opportunities in <strong class="text-white">HSE / K3 Officer, Electrical Engineering, Safety Inspection, and Operational Audit</strong> roles.
+        </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-3">
+          <a href="https://wa.me/6283101723892?text=Halo%20Salsabila,%20saya%20tertarik%20dengan%20portofolio%20Anda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-lg shadow-gold-500/20 transition">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            Chat via WhatsApp
+          </a>
+          <a href="mailto:salsabilamaratuss.f@gmail.com?subject=Opportunity%20%E2%80%94%20Salsabila%20Mar%E2%80%99atus%20Sholihah%20Fiamalia" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-white text-navy-900 hover:bg-slate-100 font-bold text-sm shadow-lg transition">
+            <i data-lucide="mail" class="w-4 h-4 text-navy-800"></i>
+            Send Direct Email
+          </a>
+          <a href="https://www.linkedin.com/in/salsabila-mar-atus-sholihah-fiamalia-a1b020362" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 border border-navy-600 text-white font-semibold text-sm transition">
+            <i data-lucide="linkedin" class="w-4 h-4 text-gold-400"></i>
+            LinkedIn Profile
+          </a>
+        </div>
+      </div>
+
+      <!-- Direct Contact Cards Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+        <!-- Email Card -->
+        <div class="bg-navy-800/80 border border-navy-700 hover:border-gold-400/60 rounded-2xl p-5 flex flex-col justify-between transition">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-navy-200">Email Address</p>
+            <p class="text-sm font-bold text-white mt-1 break-all">salsabilamaratuss.f@gmail.com</p>
+          </div>
+          <button type="button" onclick="copyContactText('salsabilamaratuss.f@gmail.com', this)" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300 transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Salin Email</span>
+          </button>
+        </div>
+
+        <!-- Phone / WhatsApp Card -->
+        <div class="bg-navy-800/80 border border-navy-700 hover:border-gold-400/60 rounded-2xl p-5 flex flex-col justify-between transition">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
+              <i data-lucide="phone" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-navy-200">Phone / WhatsApp</p>
+            <p class="text-sm font-bold text-white mt-1">+62 831-0172-3892</p>
+          </div>
+          <button type="button" onclick="copyContactText('+6283101723892', this)" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300 transition">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Salin Nomor</span>
+          </button>
+        </div>
+
+        <!-- LinkedIn Card -->
+        <div class="bg-navy-800/80 border border-navy-700 hover:border-gold-400/60 rounded-2xl p-5 flex flex-col justify-between transition">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
+              <i data-lucide="linkedin" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-navy-200">LinkedIn Network</p>
+            <p class="text-sm font-bold text-white mt-1">Salsabila Mar’atus Sholihah Fiamalia</p>
+          </div>
+          <a href="https://www.linkedin.com/in/salsabila-mar-atus-sholihah-fiamalia-a1b020362" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-gold-400 hover:text-gold-300 transition">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Kunjungi Profil
+          </a>
+        </div>
+
+        <!-- Location Card -->
+        <div class="bg-navy-800/80 border border-navy-700 hover:border-gold-400/60 rounded-2xl p-5 flex flex-col justify-between transition">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-navy-200">Current Base</p>
+            <p class="text-sm font-bold text-white mt-1">Bandung, West Java, Indonesia</p>
+          </div>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-navy-200">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Ready for Relocation / Onsite
+          </span>
+        </div>
+      </div>
+
+      <!-- Footer Copyright & Back to Top -->
+      <div class="mt-14 pt-6 border-t border-navy-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-navy-200">
+        <p>&copy; 2026 Salsabila Mar’atus Sholihah Fiamalia. All Rights Reserved.</p>
+        <a href="#home" class="inline-flex items-center gap-1.5 text-gold-400 hover:text-gold-300 font-semibold transition">
+          <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i> Back to Top
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       GOOGLE DRIVE FOLDER LIGHTBOX MODAL
+  ========================================================== -->
+  <div id="driveModal" class="fixed inset-0 z-50 hidden bg-navy-950/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeDriveModal(event)">
+    <div class="bg-white rounded-2xl w-full max-w-4xl overflow-hidden shadow-2xl border border-slate-200 flex flex-col max-h-[90vh]" onclick="event.stopPropagation()">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <i data-lucide="folder-open" class="w-5 h-5 text-gold-400 shrink-0"></i>
+          <h3 id="driveModalTitle" class="font-heading font-bold text-sm sm:text-base truncate">Dokumentasi Google Drive</h3>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <a id="driveModalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 text-xs font-bold transition">
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i> Buka di Tab Baru
+          </a>
+          <button type="button" onclick="closeDriveModal()" aria-label="Tutup" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-navy-800 transition">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Embedded Drive Frame -->
+      <div class="w-full h-[68vh] bg-slate-100 relative">
+        <iframe id="driveModalFrame" src="" title="Pratinjau Folder Google Drive" class="w-full h-full border-0"></iframe>
+      </div>
+
+      <!-- Modal Footer Note -->
+      <div class="px-6 py-3 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+        <span>Jika pratinjau terlihat kosong/error, klik tombol kuning <strong>"Buka di Tab Baru"</strong> di pojok kanan atas atau pastikan folder Drive sudah diatur ke akses publik.</span>
+        <button type="button" onclick="closeDriveModal()" class="font-semibold text-navy-800 hover:underline">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Initialize Icons & Interactive Scripts -->
+  <script>
+    lucide.createIcons();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Google Drive Folder Modal Functions
+    function openDriveModal(folderId, title) {
+      const modal = document.getElementById('driveModal');
+      const modalTitle = document.getElementById('driveModalTitle');
+      const modalFrame = document.getElementById('driveModalFrame');
+      const externalLink = document.getElementById('driveModalExternalLink');
+
+      modalTitle.textContent = title;
+      modalFrame.src = `https://drive.google.com/embeddedfolderview?id=${folderId}#grid`;
+      externalLink.href = `https://drive.google.com/drive/folders/${folderId}?usp=drive_link`;
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function closeDriveModal(event) {
+      if (event && event.target !== event.currentTarget) return;
+      const modal = document.getElementById('driveModal');
+      const modalFrame = document.getElementById('driveModalFrame');
+      modal.classList.add('hidden');
+      modalFrame.src = '';
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeDriveModal();
+    });
+
+    // Copy Contact Info Helper (iFrame-safe)
+    function copyContactText(text, btnEl) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const label = btnEl.querySelector('span');
+        if (label) {
+          const originalText = label.textContent;
+          label.textContent = 'Tersalin!';
+          setTimeout(() => { label.textContent = originalText; }, 2000);
+        }
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    }
+  </script>
+</body>
+</html>
